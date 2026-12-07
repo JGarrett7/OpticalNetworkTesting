@@ -36,9 +36,11 @@ preferred-citation:
     - family-names: Williamson
       given-names: John Garrett
       orcid: "https://orcid.org/0000-0003-0199-189X"
+      affiliation: "The University of Tulsa"
     - family-names: Schultz
       given-names: Joshua
       orcid: "https://orcid.org/0000-0002-2311-8656"
+      affiliation: "The University of Tulsa"
   journal: "Bioinspiration & Biomimetics"
   publisher:
     name: "IOP Publishing"
@@ -49,3 +51,4 @@ preferred-citation:
   month: 11
   doi: "10.1088/1748-3190/aeb999"
   url: "https://doi.org/10.1088/1748-3190/aeb999"
+  issn: "1748-3190"

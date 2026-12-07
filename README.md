@@ -1,18 +1,26 @@
-# Soft optical networks: data and code
+# Toward soft optical networks for deformation sensing: data and code
 
 [![DOI](https://img.shields.io/badge/DOI-10.1088%2F1748--3190%2Faeb999-blue)](https://doi.org/10.1088/1748-3190/aeb999)
 
-Raw data, processed results, microscopy images and MATLAB code for:
+John Garrett Williamson and Joshua Schultz, The University of Tulsa
 
-> J. G. Williamson and J. Schultz, "Toward soft optical networks for deformation sensing," *Bioinspiration & Biomimetics*, vol. 21, no. 6, p. 066001, 2026. https://doi.org/10.1088/1748-3190/aeb999
+*Bioinspiration & Biomimetics* 21(6), 066001 (2026). DOI: [10.1088/1748-3190/aeb999](https://doi.org/10.1088/1748-3190/aeb999)
 
-The scripts reproduce the plotted figures and the measured values reported in the paper from the data in this repository.
+PDF available on request: garrettwilliamson@letu.edu
+
+This repository holds the raw data, processed results, microscopy images and MATLAB code for the paper. The scripts reproduce the plotted figures and the measured values reported in the paper from the data here.
+
+## Summary
+
+Soft robots usually need a separate wire or fiber for every sensor, which gets bulky fast. Nerves avoid this by letting many receptors share one pathway. This project does the same with light. We join soft, stretchy waveguides into a network that feeds a single time-of-flight sensor. One light pulse travels through every path, and because each path has a different length, its echo arrives at a different time. By fitting the overlapping echoes, we can tell how much each sensing zone is pressed or stretched.
 
 ## Requirements
 
-- MATLAB R2024a or later (tested in R2026a)
+- MATLAB R2024a or later (tested in R2026a and R2026b)
 - Curve Fitting Toolbox
 - Signal Processing Toolbox
+
+The code doesn't run in GNU Octave. It uses Curve Fitting Toolbox `fit` objects (also stored in the `.mat` files), `readtable`, `boxchart`, `exportgraphics`, `arguments` blocks and MAT-file version 7.3, which Octave doesn't support.
 
 ## Quick start
 
@@ -20,6 +28,14 @@ The scripts reproduce the plotted figures and the measured values reported in th
 2. Open the script for the figure you want (see the table below) and click **Run**. Each script switches to its own folder, so relative paths work wherever the repository is saved.
 3. The pressure and stretch scripts open a stage selector because their processed results are included. Choose only the stages listed in the table. Stages 1 to 3 reprocess the raw data, take about 30 minutes per script and overwrite the included `processed_data_files.mat`.
 4. Figures are saved to a `Figures` folder next to each script, as `.fig`, `.eps` and `.png` (300 dpi).
+
+The fastest check is `LossProcessing.m` (Figure 11). It runs in about 10 seconds and prints `Linear estimate of loss is 0.2337 dB/mm`. `PeakLossShape.m` takes a little over a minute. Both times were measured in R2026b.
+
+| Script and stages | Run time | Checked against the published figure |
+|---|---|---|
+| `MultiPeakPressure.m`, stage 4 (Figure 3) | [TODO: fill from MATLAB] | [TODO: fill from MATLAB] |
+| `MultiPeakPressure.m`, stage 6 (Figure 7) | [TODO: fill from MATLAB] | [TODO: fill from MATLAB] |
+| `MultiPeakStretch.m`, stage 6 (Figures 8 and 9) | [TODO: fill from MATLAB] | [TODO: fill from MATLAB] |
 
 ## Where each result comes from
 
@@ -104,6 +120,7 @@ If you use this data or code, please cite the paper:
   number    = {6},
   pages     = {066001},
   publisher = {IOP Publishing},
+  issn      = {1748-3190},
   doi       = {10.1088/1748-3190/aeb999},
   url       = {https://doi.org/10.1088/1748-3190/aeb999}
 }
@@ -111,10 +128,14 @@ If you use this data or code, please cite the paper:
 
 GitHub's **Cite this repository** button (from `CITATION.cff`) gives the same reference in APA and BibTeX.
 
+## Related work
+
+The soft network is built from the Clear Flex material characterized in [Clear-Flex_So-Flex_Data](https://github.com/JGarrett7/Clear-Flex_So-Flex_Data).
+
 ## Funding
 
 This work was supported by the NSF through EFRI grant 1935312.
 
 ## Contact
 
-Questions about the data or code: open an issue on this repository.
+Using this? Start a [GitHub Discussion](https://github.com/JGarrett7/OpticalNetworkTesting/discussions) or email garrettwilliamson@letu.edu. To report a problem with the data or code, open an issue on this repository.
