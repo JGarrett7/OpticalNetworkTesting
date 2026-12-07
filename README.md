@@ -31,12 +31,6 @@ The code doesn't run in GNU Octave. It uses Curve Fitting Toolbox `fit` objects 
 
 The fastest check is `LossProcessing.m` (Figure 11). It runs in about 10 seconds and prints `Linear estimate of loss is 0.2337 dB/mm`. `PeakLossShape.m` takes a little over a minute. Both times were measured in R2026b.
 
-| Script and stages | Run time | Checked against the published figure |
-|---|---|---|
-| `MultiPeakPressure.m`, stage 4 (Figure 3) | [TODO: fill from MATLAB] | [TODO: fill from MATLAB] |
-| `MultiPeakPressure.m`, stage 6 (Figure 7) | [TODO: fill from MATLAB] | [TODO: fill from MATLAB] |
-| `MultiPeakStretch.m`, stage 6 (Figures 8 and 9) | [TODO: fill from MATLAB] | [TODO: fill from MATLAB] |
-
 ## Where each result comes from
 
 | Paper item | Folder | Script | What to run |
